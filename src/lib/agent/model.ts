@@ -5,7 +5,7 @@ import { createGoogleGenerativeAI } from "@ai-sdk/google";
 const DEFAULTS = {
   anthropic: "claude-sonnet-4-5",
   openai: "gpt-4.1",
-  google: "gemini-2.5-flash",
+  google: "gemini-3.5-flash-lite",
 } as const;
 
 export function getModel() {
